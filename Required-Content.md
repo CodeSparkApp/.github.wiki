@@ -1,3 +1,4 @@
+### These are the required Contents of Codespark: ###
 Die Programmiersprache Java  
 Entwicklungsumgebungen (Eclipse, NetBeans und IntelliJ IDEA)   
 Java Packages  
